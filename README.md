@@ -34,6 +34,9 @@ An interactive Power BI dashboard that analyses company finances: revenue, expen
 ## Tools
 Excel, Power BI, DAX
 
+<img width="1559" height="743" alt="{EEA7DCB1-69B1-4CFB-9FC5-411AB730579D}" src="https://github.com/user-attachments/assets/bbcf7673-48b5-48bf-b5a4-3ca24106d655" />
+
+
 
 ## Key Insights
 - Add your findings here (e.g., top department by profit, loss-making departments, best month)
