@@ -41,7 +41,7 @@ Excel, Power BI, DAX
 
 ## Key Insights
 - Add your findings here (e.g., top department by profit, loss-making departments, best month)
-- - Revenue was ₹15.14 crore with a net profit of ₹2.96 crore (19.6% margin).
+- Revenue was ₹15.14 crore with a net profit of ₹2.96 crore (19.6% margin).
 - Revenue reached 97.5% of the ₹15.52 crore budget.
 - Sales earned the most profit (₹1.21 crore), while IT had the best margin (30.0%).
 - HR made a loss of ₹2.8 lakh, and Marketing barely broke even (0.4% margin).
